@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.cache/
+assets/
+checkpoints/
+data/
+*.hdf5
+*.pt
+*.mp4

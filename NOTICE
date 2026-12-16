@@ -1,0 +1,41 @@
+GDA-VLA
+Learning Policy-Compatible Grasp-Depth Adaptation for Tactile-Free Bimanual Carton Manipulation
+
+Copyright 2026 GDA-VLA Authors
+
+Third-party components and attribution
+---------------------------------------
+
+This project builds on openpi, an open-source robot policy training and
+inference framework by Physical Intelligence
+(https://github.com/Physical-Intelligence/openpi), licensed under the
+Apache License, Version 2.0.
+
+The SigLIP and Gemma model code (used by the PaliGemma vision-language
+backbone) is derived from Big Vision
+(https://github.com/google-research/big_vision) and retains the original
+copyright notice:
+
+    Copyright 2024 Big Vision Authors.
+
+    Licensed under the Apache License, Version 2.0 (the "License");
+    you may not use this file except in compliance with the License.
+    You may obtain a copy of the License at
+
+        http://www.apache.org/licenses/LICENSE-2.0
+
+The Gemma model weights are subject to the Gemma Terms of Use
+(https://ai.google.dev/gemma/terms). Gemma weights are NOT distributed with
+this repository; see LICENSE_GEMMA.txt.
+
+Original components
+--------------------
+
+The following components are original to GDA-VLA:
+
+- The recurrent visual-action residual predictor (GRU / MLP / Transformer
+  compensator) in src/openpi/models_pytorch/.
+- The planar-displacement guard and the gated deployment nodes in
+  examples/aloha_real/.
+- Whole-trajectory grasp-depth augmentation and phase-segmented residual
+  labeling in scripts/.
