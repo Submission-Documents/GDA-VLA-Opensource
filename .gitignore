@@ -9,3 +9,4 @@ data/
 *.hdf5
 *.pt
 *.mp4
+!demo_videos/*.mp4
